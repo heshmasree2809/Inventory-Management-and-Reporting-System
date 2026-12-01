@@ -95,7 +95,7 @@ INSERT INTO `products` VALUES
                            (53, 'Green Screen',      1500,   6, 'Accessories',  10),
                            (54, 'Ring Light',        2500,   4, 'Accessories',  10),
                            (55, 'Drawing Tablet',    8000,   3, 'Electronics',  10),
-                           (56, 'VR Headset',       45000,   1, 'Electronics',  10);
+                           (56, 'VR Headset',       45000,   2, 'Electronics',  10);
 /*!40000 ALTER TABLE `products` ENABLE KEYS */;
 UNLOCK TABLES;
 
